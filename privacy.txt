@@ -1,7 +1,7 @@
 
 Privacy Policy
 
-Last Updated: October 26, 2026
+Last Updated: November 12, 2026
 
 IPTV - Arty ("we", "our", or "the App") respects your privacy and is committed to protecting your information. This Privacy Policy explains what data may be collected when you use the App, how it is used, and what choices you have regarding your data.
 1. Information We Collect
@@ -16,7 +16,7 @@ A playlist file you pick is read on your device only. The app keeps a temporary 
 We do not intentionally transmit playlist credentials to our servers, except when you explicitly submit diagnostic information.
 Analytics Data (Android app)
 
-On Android, we use Google Analytics for Firebase to collect anonymous usage information such as app launches, feature usage, navigation patterns, and session stability. Channel names are not sent to analytics. Player error text sent to analytics is cut to 100 characters, and web addresses in it are masked the same way as in error reports.
+On Android, we use Google Analytics for Firebase to collect anonymous usage information such as app launches, feature usage, navigation patterns, and session stability. Channel names are not sent to analytics. Player error text sent to analytics is cut to 100 characters, and web addresses in it are masked the same way as in error reports. Firebase Analytics is configured not to collect the Android Advertising ID.
 
 This information does not directly identify individual users and is used only to improve app performance and reliability.
 Error Reports
@@ -42,15 +42,9 @@ Crash reports that Firebase Crashlytics sends automatically are not masked in th
 Anonymous Account (Android app)
 
 When the App starts, it signs you in anonymously to our backend, which runs on Supabase. The session is kept on your device, so the same anonymous account is reused on later launches. The account is a random identifier with no name, email address or device identifier attached. Its record holds only that identifier, a creation timestamp and default profile fields. The identifier is used only to link the error reports you choose to send. Like any online service, the backend receives your IP address when the App connects to it.
-Advertising Data (Android app)
+Advertising (Android app)
 
-On Android, the App uses Google AdMob to display advertisements.
-
-AdMob may collect identifiers such as:
-
-Android Advertising ID
-
-These identifiers may be used for fraud prevention, ad delivery, and ad personalization depending on your device settings and consent preferences.
+The App shows no advertisements. It does not include an advertising SDK, and Firebase Analytics is configured not to collect the Android Advertising ID. The App does not request the advertising ID permission.
 2. How We Use Information
 
 Collected information is used only to:
@@ -60,8 +54,6 @@ provide and maintain App functionality
 improve performance and stability
 
 analyze crashes and technical issues
-
-display advertisements where applicable (Android app)
 
 We do not sell personal information.
 3. Data Storage and Retention
@@ -77,14 +69,12 @@ request access to your personal data
 
 request correction or deletion of stored data
 
-withdraw consent for analytics or advertising identifiers (Android app)
+withdraw consent for analytics (Android app)
 5. Third-Party Services
 
 The Android app may rely on:
 
 Google Play Services
-
-AdMob
 
 Firebase Analytics / Crashlytics
 
